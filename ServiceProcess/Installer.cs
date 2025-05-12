@@ -296,7 +296,7 @@ namespace Jannesen.Service.ServiceProcess
             ArgumentNullException.ThrowIfNull(role);
 
             try {
-                if (string.Compare(AccountName, "NT SERVICE", StringComparison.OrdinalIgnoreCase) != 0)
+                if (!string.Equals(AccountName, "NT SERVICE", StringComparison.OrdinalIgnoreCase))
                     return ;
 
                 var accountName = "NT SERVICE\\" + ServiceName;
