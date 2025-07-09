@@ -15,7 +15,6 @@
         <SignAssembly>true</SignAssembly>
         <AssemblyOriginatorKeyFile>Jannesen.Service.snk</AssemblyOriginatorKeyFile>
         <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
-        <AutoGenerateBindingRedirects>false</AutoGenerateBindingRedirects>
 
         <Company>Jannesen B.V.</Company>
         <Version>1.10.00.001</Version>
