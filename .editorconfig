@@ -89,7 +89,6 @@ dotnet_diagnostic.SYSLIB1054.severity = none
 dotnet_diagnostic.IDE0017.severity = error
 dotnet_diagnostic.IDE0029.severity = error
 dotnet_diagnostic.IDE0030.severity = error
-dotnet_diagnostic.IDE0031.severity = error
 dotnet_diagnostic.IDE0044.severity = error
 dotnet_diagnostic.IDE0051.severity = error
 dotnet_diagnostic.IDE0075.severity = error

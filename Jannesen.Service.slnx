@@ -1,0 +1,11 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+  </Configurations>
+  <Project Path="../Jannesen.Configuration.Settings/Jannesen.Configuration.Settings.csproj" >
+    <Platform Project="AnyCPU" />
+  </Project>
+  <Project Path="Jannesen.Service.csproj" >
+    <Platform Project="x64" />
+  </Project>
+</Solution>
